@@ -1,7 +1,9 @@
-# Personal Project Management Tool: Technical Specification
+# Kiln: Technical Specification
+
+*Kiln is Luka's personal project management and productivity tool.*
 
 > Living overview of everything agreed so far. Status markers: ✅ decided · 🟡 proposed, awaiting confirmation · ❓ open.
-> Last updated: 2026-12-20
+> Last updated: 2026-12-20 (named Kiln)
 
 ---
 
@@ -94,4 +96,5 @@
 | 2026-12-20 | Desktop and mobile preferred (desktop-only as fallback). |
 | 2026-12-20 | Integrations priority: Todoist, Claude, Notion. |
 | 2026-12-20 | Dark mode is a requirement. |
+| 2026-12-20 | Tool name: **Kiln** (the repo name stays `project-management`). |
 | 2026-12-20 | Repo: `lsapundzic/project-management`; hosting on Vercel. |
